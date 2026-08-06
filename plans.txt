@@ -1,0 +1,4 @@
+Launch -> Ha first launch feldobja a tutorialt és a játékmód választót
+Ha nem first launch, akkor elindul a legutóbb kiválasztott móddal (onStart inicializálja a viewmodelt)
+Beállítások egy fogaskerék ikonra kattintva jelennek meg (játékmód, stb)
+Többi csak ui

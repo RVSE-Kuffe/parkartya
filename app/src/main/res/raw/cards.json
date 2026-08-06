@@ -1,0 +1,44 @@
+{
+  "cards": [
+    {
+      "theme": "SELF_KNOWLEDGE",
+      "content": "Deals 5 damage to enemy",
+      "rarity": "COMMON"
+    },
+    {
+      "theme": "US_KNOWLEDGE",
+      "content": "Freeze enemy for 2 turns",
+      "rarity": "COMMON"
+    },
+    {
+      "theme": "FUNNY",
+      "content": "Make enemy laugh and lose 2 actions",
+      "rarity": "COMMON"
+    },
+    {
+      "theme": "TASK",
+      "content": "Complete a task and gain 3 HP",
+      "rarity": "RARE"
+    },
+    {
+      "theme": "SELF_KNOWLEDGE",
+      "content": "Drain 4 HP from enemy and gain it",
+      "rarity": "EPIC"
+    },
+    {
+      "theme": "US_KNOWLEDGE",
+      "content": "Freeze enemy for 2 turns",
+      "rarity": "COMMON"
+    },
+    {
+      "theme": "FUNNY",
+      "content": "Call down meteors dealing massive damage to all enemies",
+      "rarity": "LEGENDARY"
+    },
+    {
+      "theme": "TASK",
+      "content": "Rewind time and take another turn",
+      "rarity": "LEGENDARY"
+    }
+  ]
+}
