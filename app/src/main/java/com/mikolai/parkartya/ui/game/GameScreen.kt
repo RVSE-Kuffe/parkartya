@@ -1,0 +1,41 @@
+package com.mikolai.parkartya.ui.game
+
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.Modifier
+import androidx.lifecycle.viewmodel.compose.viewModel
+
+@Composable
+fun GameScreen(
+    modeId: String,
+    viewModel: GameViewModel = viewModel()
+) {
+    val uiState by viewModel.uiState.collectAsState()
+
+    LaunchedEffect(modeId) {
+        viewModel.loadCards(modeId)
+    }
+
+    Box(modifier = Modifier.fillMaxSize()) {
+        CardStack(
+            cards = uiState.remainingCards,
+            interactionState = uiState.currentCardState,
+            onCardClick = { viewModel.onCardClicked() }
+        )
+    }
+}
+
+@Composable
+fun CardStack(
+    cards: List<Card>,
+    interactionState: CardInteractionState,
+    onCardClick: () -> Unit
+) {
+    Box(modifier = Modifier.fillMaxSize()) {
+
+    }
+}
