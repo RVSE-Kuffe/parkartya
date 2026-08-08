@@ -55,6 +55,7 @@ class GameViewModel @Inject constructor(
 
                 _uiState.update { currentState ->
                     currentState.copy(
+                        isLoading = false,
                         remainingMixedCards = mixedCards
                     )
                 }
@@ -66,6 +67,7 @@ class GameViewModel @Inject constructor(
 
                 _uiState.update { currentState ->
                     currentState.copy(
+                        isLoading = false,
                         remainingSelfKnowledgeCards = selfKnowledge,
                         remainingUsKnowledgeCards = usKnowledge,
                         remainingFunnyCards = funny,
@@ -105,7 +107,7 @@ class GameViewModel @Inject constructor(
         }
     }
 
-    fun onFullscreenCardClicked() {
+    fun swipeOutCurrentCard() {
         _uiState.update { currentState ->
             currentState.copy(
                 currentCardState = CardInteractionState.SWIPING_OUT
@@ -113,7 +115,7 @@ class GameViewModel @Inject constructor(
         }
     }
 
-    fun onCardSwipedOut() {
+    fun onCardDismissed() {
         _uiState.update { currentState ->
             currentState.copy(
                 flippedCard = null,
@@ -130,6 +132,7 @@ enum class CardInteractionState {
 }
 
 data class GameUiState(
+    val isLoading: Boolean = true,
     val remainingMixedCards: List<Card> = emptyList(),
     val remainingSelfKnowledgeCards: List<Card> = emptyList(),
     val remainingUsKnowledgeCards: List<Card> = emptyList(),
