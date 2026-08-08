@@ -1,4 +1,4 @@
-package com.mikolai.parkartya
+package com.mikolai.parkartya.ui.game
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -9,9 +9,6 @@ import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
-import com.mikolai.parkartya.ui.game.GameScreen
-import com.mikolai.parkartya.ui.game.ModeSelectionScreen
-import com.mikolai.parkartya.ui.game.NavigationRoute
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
