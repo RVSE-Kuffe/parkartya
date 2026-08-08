@@ -1,24 +1,22 @@
 package com.mikolai.parkartya.ui.game
 
-import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material3.Button
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.Alignment
-import androidx.compose.ui.Modifier
+import androidx.hilt.navigation.compose.hiltViewModel
+import com.mikolai.parkartya.domain.model.GameMode
 
 @Composable
-fun ModeSelectionScreen(onModeSelected: (String) -> Unit) {
-    Column(
-        modifier = Modifier.fillMaxSize(),
-        horizontalAlignment = Alignment.CenterHorizontally
-    ) {
-        Button(onClick = { onModeSelected(GAMEMODE_MIXED) }) {
-            Text("Összes kártya")
+fun ModeSelectionScreen(
+    onModeSelected: (String) -> Unit,
+    viewModel: ModeSelectionViewModel = hiltViewModel()
+) {
+
+    Button(onClick = {
+        viewModel.selectMode(GameMode.MULTI_DECK) { modeId ->
+            onModeSelected(modeId)
         }
-        Button(onClick = { onModeSelected(GAMEMODE_CATEGORIES) }) {
-            Text("Kategóriák")
-        }
+    }) {
+        Text("Több paklis mód")
     }
 }
