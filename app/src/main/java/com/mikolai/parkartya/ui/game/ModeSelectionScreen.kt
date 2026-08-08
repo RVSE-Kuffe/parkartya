@@ -14,10 +14,10 @@ fun ModeSelectionScreen(onModeSelected: (String) -> Unit) {
         modifier = Modifier.fillMaxSize(),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
-        Button(onClick = { onModeSelected("all") }) {
+        Button(onClick = { onModeSelected(GAMEMODE_MIXED) }) {
             Text("Összes kártya")
         }
-        Button(onClick = { onModeSelected("categories") }) {
+        Button(onClick = { onModeSelected(GAMEMODE_CATEGORIES) }) {
             Text("Kategóriák")
         }
     }
