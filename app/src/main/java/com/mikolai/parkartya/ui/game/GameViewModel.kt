@@ -140,7 +140,7 @@ data class GameUiState(
     val remainingTaskCards: List<Card> = emptyList(),
     val currentCardState: CardInteractionState = CardInteractionState.IN_STACK,
     val currentGameMode: GameMode = GameMode.SINGLE_DECK,
-    val flippedCard: Card ?= null
+    val flippedCard: Card ? = null
 ) {
     val isGameOver: Boolean
         get() = when (currentGameMode) {
