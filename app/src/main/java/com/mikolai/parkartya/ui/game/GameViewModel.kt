@@ -5,6 +5,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.mikolai.parkartya.domain.model.Card
 import com.mikolai.parkartya.domain.model.CardTheme
+import com.mikolai.parkartya.domain.model.GameMode
 import com.mikolai.parkartya.domain.persistence.CardRepository
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -24,13 +25,32 @@ class GameViewModel @Inject constructor(
     val uiState: StateFlow<GameUiState> = _uiState.asStateFlow()
 
     init {
-        val modeId: String = savedStateHandle["modeId"] ?: GAMEMODE_MIXED
-        loadCards(modeId)
+        val mode: GameMode = getGameMode(savedStateHandle["modeId"] ?: "SINGLE_DECK")
+        initGameMode(mode)
+        loadCards(mode)
     }
 
-    fun loadCards(mode: String) {
+    fun getGameMode(mode: String): GameMode {
+        var gameMode: GameMode = GameMode.SINGLE_DECK
+        gameMode = try {
+            GameMode.valueOf(mode)
+        } catch (e: IllegalArgumentException) {
+            GameMode.SINGLE_DECK
+        }
+        return gameMode
+    }
+
+    fun initGameMode(mode: GameMode) {
+        _uiState.update { currentState ->
+            currentState.copy(
+                currentGameMode = mode
+            )
+        }
+    }
+
+    fun loadCards(mode: GameMode) {
         viewModelScope.launch {
-            if (mode == GAMEMODE_MIXED) {
+            if (mode == GameMode.SINGLE_DECK) {
                 val mixedCards = repository.getAllCards().shuffled()
 
                 _uiState.update { currentState ->
@@ -56,12 +76,50 @@ class GameViewModel @Inject constructor(
         }
     }
 
-    fun onCardClicked() {
+    fun onCardClicked(type: CardDeckType) {
+        _uiState.update { currentState ->
 
+            val targetList = when (type) {
+                CardDeckType.MIXED -> currentState.remainingMixedCards
+                CardDeckType.SELF_KNOWLEDGE -> currentState.remainingSelfKnowledgeCards
+                CardDeckType.US_KNOWLEDGE -> currentState.remainingUsKnowledgeCards
+                CardDeckType.FUNNY -> currentState.remainingFunnyCards
+                CardDeckType.TASK -> currentState.remainingTaskCards
+            }
+
+            val topCard = targetList.firstOrNull() ?: return@update currentState
+            val remainingList = targetList.drop(1)
+
+            val stateWithDeckUpdated = when (type) {
+                CardDeckType.MIXED -> currentState.copy(remainingMixedCards = remainingList)
+                CardDeckType.SELF_KNOWLEDGE -> currentState.copy(remainingSelfKnowledgeCards = remainingList)
+                CardDeckType.US_KNOWLEDGE -> currentState.copy(remainingUsKnowledgeCards = remainingList)
+                CardDeckType.FUNNY -> currentState.copy(remainingFunnyCards = remainingList)
+                CardDeckType.TASK -> currentState.copy(remainingTaskCards = remainingList)
+            }
+
+            stateWithDeckUpdated.copy(
+                flippedCard = topCard,
+                currentCardState = CardInteractionState.FLIPPED_FULLSCREEN
+            )
+        }
+    }
+
+    fun onFullscreenCardClicked() {
+        _uiState.update { currentState ->
+            currentState.copy(
+                currentCardState = CardInteractionState.SWIPING_OUT
+            )
+        }
     }
 
     fun onCardSwipedOut() {
-
+        _uiState.update { currentState ->
+            currentState.copy(
+                flippedCard = null,
+                currentCardState = CardInteractionState.IN_STACK
+            )
+        }
     }
 }
 
@@ -77,32 +135,16 @@ data class GameUiState(
     val remainingUsKnowledgeCards: List<Card> = emptyList(),
     val remainingFunnyCards: List<Card> = emptyList(),
     val remainingTaskCards: List<Card> = emptyList(),
-    val currentCardState: CardInteractionState = CardInteractionState.IN_STACK
+    val currentCardState: CardInteractionState = CardInteractionState.IN_STACK,
+    val currentGameMode: GameMode = GameMode.SINGLE_DECK,
+    val flippedCard: Card ?= null
 ) {
-    fun copy(remainingMixedCards: List<Card>): GameUiState {
-        return     GameUiState(
-            remainingMixedCards = remainingMixedCards,
-            remainingSelfKnowledgeCards = this.remainingSelfKnowledgeCards,
-            remainingUsKnowledgeCards = this.remainingUsKnowledgeCards,
-            remainingFunnyCards = this.remainingFunnyCards,
-            remainingTaskCards = this.remainingTaskCards,
-            currentCardState = this.currentCardState
-        )
-    }
-
-    fun copy (
-        remainingSelfKnowledgeCards: List<Card> = this.remainingSelfKnowledgeCards,
-        remainingUsKnowledgeCards: List<Card> = this.remainingUsKnowledgeCards,
-        remainingFunnyCards: List<Card> = this.remainingFunnyCards,
-        remainingTaskCards: List<Card> = this.remainingTaskCards,
-    ): GameUiState {
-        return GameUiState(
-            remainingMixedCards = this.remainingMixedCards,
-            remainingSelfKnowledgeCards = remainingSelfKnowledgeCards,
-            remainingUsKnowledgeCards = remainingUsKnowledgeCards,
-            remainingFunnyCards = remainingFunnyCards,
-            remainingTaskCards = remainingTaskCards,
-            currentCardState = this.currentCardState
-        )
-    }
+    val isGameOver: Boolean
+        get() = when (currentGameMode) {
+            GameMode.SINGLE_DECK -> remainingMixedCards.isEmpty()
+            GameMode.MULTI_DECK -> remainingSelfKnowledgeCards.isEmpty() &&
+                    remainingUsKnowledgeCards.isEmpty() &&
+                    remainingFunnyCards.isEmpty() &&
+                    remainingTaskCards.isEmpty()
+        }
 }

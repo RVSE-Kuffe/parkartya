@@ -6,3 +6,11 @@ sealed class NavigationRoute(val route: String) {
         fun createRoute(modeId: String) = "game/$modeId"
     }
 }
+
+enum class CardDeckType {
+    SELF_KNOWLEDGE,
+    US_KNOWLEDGE,
+    FUNNY,
+    TASK,
+    MIXED
+}
