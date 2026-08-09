@@ -8,6 +8,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
+import timber.log.Timber
 import javax.inject.Inject
 
 @HiltViewModel
@@ -22,9 +23,11 @@ class MainViewModel @Inject constructor(
         viewModelScope.launch {
             val isFirstLaunch = repository.getIsFirstLaunch()
             if (isFirstLaunch) {
+                Timber.i("First launch detected. Navigating to ModeSelection.")
                 _startDestination.value = NavigationRoute.ModeSelection.route
             } else {
                 val savedMode = repository.getGameMode()
+                Timber.i("Using saved game mode: ${savedMode.name}")
                 _startDestination.value = NavigationRoute.Game.createRoute(savedMode.name)
             }
         }

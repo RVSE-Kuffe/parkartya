@@ -11,6 +11,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
+import timber.log.Timber
 
 class CardRepositoryImpl(private val context: Context) : CardRepository {
     private val gson = Gson()
@@ -31,6 +32,7 @@ class CardRepositoryImpl(private val context: Context) : CardRepository {
             val cardTheme = CardTheme.valueOf(theme.uppercase())
             getAllCards().filter { it.theme == cardTheme }
         } catch (e: IllegalArgumentException) {
+            Timber.e(e, "Error while loading by theme: $theme")
             emptyList()
         }
     }
@@ -44,6 +46,7 @@ class CardRepositoryImpl(private val context: Context) : CardRepository {
             val wrapper = gson.fromJson(json, CardJsonWrapper::class.java)
             wrapper.cards.map { it.toDomainCard() }
         } catch (e: Exception) {
+            Timber.e(e, "Error loading cards")
             emptyList()
         }
     }
@@ -51,14 +54,14 @@ class CardRepositoryImpl(private val context: Context) : CardRepository {
     private data class CardJsonWrapper(val cards: List<CardJson>)
 
     private data class CardJson(
-        val theme: String,
-        val content: String,
+        val category: String,
+        val question: String,
         val rarity: String
     ) {
         fun toDomainCard(): Card {
             return Card(
-                theme = CardTheme.valueOf(theme.uppercase()),
-                content = content,
+                theme = CardTheme.valueOf(category.uppercase()),
+                content = question,
                 rarity = CardRarity.valueOf(rarity.uppercase())
             )
         }

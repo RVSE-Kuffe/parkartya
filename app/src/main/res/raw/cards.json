@@ -1,447 +1,447 @@
 {
-  "questions": [
+  "cards": [
     {
       "id": "q001",
       "question": "Mit kedvelsz magadban?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q002",
       "question": "Mit kedvelsz a párodban?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     },
     {
       "id": "q003",
       "question": "Milyen érzéseid vannak, amikor a párodra gondolsz?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     },
     {
       "id": "q004",
       "question": "Mit tanultál a párodtól?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q005",
       "question": "Mit tanítottál meg a párodnak?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q006",
       "question": "Miért vagy büszke a párodra?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     },
     {
       "id": "q007",
       "question": "Mik azok a tulajdonságok, amelyeken szükséges lenne a párodnak javítania?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "epic"
     },
     {
       "id": "q008",
       "question": "Mik azok a tulajdonságok, amelyeken szükséges lenne javítanod?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "epic"
     },
     {
       "id": "q009",
       "question": "A párod, melyik tulajdonsága zavar leginkább?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "epic"
     },
     {
       "id": "q010",
       "question": "Szerinted, melyik tulajdonságod zavarja legjobban a párodat?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "epic"
     },
     {
       "id": "q011",
       "question": "Miben hasonlítotok egymásra?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     },
     {
       "id": "q012",
       "question": "Miben különböztök egymástól?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     },
     {
       "id": "q013",
       "question": "Mennyire értetek egyet a lényeges kérdésekben?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q014",
       "question": "Hogyan kezelitek együtt a stresszes helyzeteket?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q015",
       "question": "Mikor voltál utoljára igazán boldog a pároddal?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     },
     {
       "id": "q016",
       "question": "Melyik, pároddal együtt töltött pillanatot élnéd újra?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     },
     {
       "id": "q017",
       "question": "Meg tud nevettetni a párod?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     },
     {
       "id": "q018",
       "question": "Te meg tudod nevettetni a párodat?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     },
     {
       "id": "q019",
       "question": "Melyek azok a szabadidős tevékenységek, amiket mindketten szerettek?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     },
     {
       "id": "q020",
       "question": "Úgy érzed, hogy fejlődik a kapcsolatotok?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q021",
       "question": "Milyen közös célokat valósítottatok meg együtt?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q022",
       "question": "Milyen jövőbeni közös céljaitok vannak?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q023",
       "question": "Mi az, amit mindenképpen ki szeretnél próbálni a párod társaságában?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     },
     {
       "id": "q024",
       "question": "A párod az első, akinek elmondod, ha valami nagyon fontos dolog történt az életedben?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q025",
       "question": "Amikor a barátaid a párodról kérdeznek, őszintén válaszolsz nekik?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "epic"
     },
     {
       "id": "q026",
       "question": "Megbeszélitek egymással a legfontosabb dolgokat?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q027",
       "question": "Visszajelzed a párodnak, ha esetleg megbántott?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q028",
       "question": "A párod őszintén elmondja neked, ha megbántottad őt?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q029",
       "question": "Milyen gyakran vannak mély beszélgetéseitek?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q030",
       "question": "Vannak titkok, amelyeket őrzöl a párod előtt?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "epic"
     },
     {
       "id": "q031",
       "question": "Hazudtál valaha a párodnak?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "epic"
     },
     {
       "id": "q032",
       "question": "A párod hazudott már neked?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "epic"
     },
     {
       "id": "q033",
       "question": "Maximálisan megbíztok egymásban?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q034",
       "question": "Volt már olyan, hogy féltékenységből nem engedtél meg valamit a párodnak?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "epic"
     },
     {
       "id": "q035",
       "question": "Megvan köztetek a kellő intimitás?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "epic"
     },
     {
       "id": "q036",
       "question": "Milyen a szexuális életetek?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "legendary"
     },
     {
       "id": "q037",
       "question": "Vannak olyan szituációk, amikor szavak nélkül is megértitek egymást?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     },
     {
       "id": "q038",
       "question": "Gondoltál már arra a kapcsolatotok alatt, hogy jobb lenne szakítani?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "legendary"
     },
     {
       "id": "q039",
       "question": "El tudod képzelni, hogy életed végéig a pároddal leszel?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "epic"
     },
     {
       "id": "q040",
       "question": "Milyen érzéseid vannak, amikor a közös jövőtökre gondolsz?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q041",
       "question": "Ki az a személy a családodban, akivel a legőszintébb vagy?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q042",
       "question": "Mi a legkülönlegesebb családi hagyományod? Mi a kedvenc családi hagyományod?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q043",
       "question": "Hogyan fejezi ki a családod a szeretetet és a ragaszkodást?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q044",
       "question": "Szeretnél szülő lenni? Ha igen, miért?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "epic"
     },
     {
       "id": "q045",
       "question": "Melyik osztályközösség vagy tanár volt a legnagyobb hatással az életedre, amikor felnőttél?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q046",
       "question": "Miben különbözöl leginkább attól a személytől, aki a középiskolában voltál?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q047",
       "question": "Ha egy dolgot megváltoztathatnál azon, ahogyan nevelkedtél, mi lenne az, és miért?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "epic"
     },
     {
       "id": "q048",
       "question": "Melyik könyv volt rád a legnagyobb hatással gyerekkorodban?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q049",
       "question": "Mit csináltál szívesen gyerekkorodban, ami ma már nem része az életednek?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q050",
       "question": "Melyik étel vagy ital idézi fel benned leginkább az otthon érzését?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q051",
       "question": "Milyen szabályokat vagy szokásokat követett a családod, amikor felnőttél, amelyeket a saját családodban is bevezetnél? Milyen szabályokat vagy szokásokat nem követnél már?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q052",
-      "question": "Szerinted kell-e a gyerekeknek segíteniük a házimunkában?",
-      "category": "self-knowledge",
+      "question": "Szerinted kell_e a gyerekeknek segíteniük a házimunkában?",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q053",
       "question": "Mi a legfontosabb szeretetnyelved?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q054",
       "question": "Mesélj az első szívfájdalmadról!",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "epic"
     },
     {
       "id": "q055",
       "question": "Hiszel a lelki társakban?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q056",
       "question": "Mikor mondtad először, hogy „szeretlek” valakinek, aki nem a családod tagja volt?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "epic"
     },
     {
       "id": "q057",
       "question": "Számodra mit jelent jónak lenni az ágyban?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "legendary"
     },
     {
       "id": "q058",
       "question": "Mi az a nagyon hétköznapi cselekvés, amit nagyon élvezel?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q059",
       "question": "Mi a kedvenc emléked kettőnkkel kapcsolatban?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     },
     {
       "id": "q060",
       "question": "Mi az a kérdés, amit szeretnél nekem feltenni, de félsz megkérdezni?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "legendary"
     },
     {
       "id": "q061",
       "question": "Nevezz meg három közös dolgot bennünk!",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     },
     {
       "id": "q062",
       "question": "Írd le azt a fizikai érintést, amely a legjobban közvetíti számodra, hogy a másik szeret?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "epic"
     },
     {
       "id": "q063",
       "question": "Melyek voltak életed legmagasabb és legmélyebb pontjai?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "epic"
     },
     {
       "id": "q064",
       "question": "Ha bocsánatot kérhetnél egy embertől a múltadból, ki lenne az, és miért?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "epic"
     },
     {
       "id": "q065",
       "question": "Ha csupán egyetlen éved lenne csak hátra az életedből, mit változtatnál azon, ahogyan az idődet töltöd?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "epic"
     },
     {
       "id": "q066",
       "question": "Milyen egy tökéletes nap a számodra?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q067",
       "question": "Mesélj valakiről, akivel már nem beszélsz, de nagyon szeretnéd, ha még mindig barátok lennétek!",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "epic"
     },
     {
       "id": "q068",
       "question": "Mi volt az a szívesség, amit legutoljára tettél egy idegennek?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q069",
       "question": "Mi az, amiben igazán jó vagy?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q070",
       "question": "Mi a kedvenc időtöltésed, amit egyedül csinálsz?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q071",
       "question": "Mi volt az eddigi legnagyobb eredménye, amit elértél az életedben?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q072",
       "question": "Mit tartasz a legnagyobb hibának, amit valaha elkövettél?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "epic"
     },
     {
       "id": "q073",
       "question": "Mesélj egy olyan alkalomról, amikor úgy érezted, hogy teljesen kikerültél a komfortzónádból!",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q074",
       "question": "Mi volt a legnagyobb kockázat, amit valaha vállaltál? Megtennéd újra?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "rare"
     },
     {
@@ -453,55 +453,55 @@
     {
       "id": "q076",
       "question": "Mi stresszel téged a legjobban utazás közben?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q077",
       "question": "Szeretsz sportolni? Mi a kedvenc mozgásformád?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q078",
       "question": "Mi az, ami felvidít, ha szomorú vagy?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q079",
       "question": "Tervezed, hogy idős korukban gondoskodsz majd a szüleidről?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q080",
-      "question": "Mi a véleményed a kábítószer-fogyasztásról?",
-      "category": "self-knowledge",
+      "question": "Mi a véleményed a kábítószer_fogyasztásról?",
+      "category": "self_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q081",
       "question": "Mikor érzed magad a legerősebbnek?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q082",
       "question": "Hogyan szoktad magad kényeztetni?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q083",
       "question": "Melyek voltak a legsúlyosabb sérülések vagy az egészségeddel kapcsolatos aggodalmak az életedben?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "epic"
     },
     {
       "id": "q084",
       "question": "Mit tennél, ha megtudnád, hogy halálos betegséged van? Mit tennél, ha megtudnád, hogy halálos betegségem van?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "legendary"
     },
     {
@@ -513,49 +513,49 @@
     {
       "id": "q086",
       "question": "Milyen körülmények között szabad hazudni szerinted?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q087",
       "question": "Miért vagy a leghálásabb?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q088",
       "question": "Miben vagy a legönzőbb?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "epic"
     },
     {
       "id": "q089",
       "question": "Mit gondolsz, milyen három szóval jellemeznek téged mások a leggyakrabban?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q090",
       "question": "Mi miatt aggódsz a legtöbbet?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q091",
       "question": "Mi az, amiért szeretnéd, ha többen ismernének el téged?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q092",
       "question": "Mi az, amiben szeretnéd, ha jobb lennél?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q093",
       "question": "Nevezz meg valamit, amire szerinted mindig érdemes költeni.",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
@@ -567,19 +567,19 @@
     {
       "id": "q095",
       "question": "Mi motivál téged szakmailag?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q096",
       "question": "Mikor fordítottál utoljára nagy energiát valamire a munkádon vagy a tanuláson kívül?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q097",
       "question": "Mesélj arról a személyről, akit a legjobban csodálsz, és aki nem egy híresség.",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "rare"
     },
     {
@@ -591,19 +591,19 @@
     {
       "id": "q099",
       "question": "Mi a fontosabb: a megbocsátás vagy az elfogadás?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q100",
       "question": "Hiszel egy felsőbb erőben vagy valamiben, ami a fizikai világon túl van?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q101",
       "question": "Adományoztál már olyan kampányra vagy szervezetnek, amit nem ismertél? Ha igen, miért?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
@@ -615,19 +615,19 @@
     {
       "id": "q103",
       "question": "Melyik filmet láttad a legtöbbször?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q104",
       "question": "Mesélj egy olyan cikkről, amit nemrég olvastál, és ami megváltoztatta a véleményedet valamiről!",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q105",
       "question": "Mesélj arról a témáról, ami a legjobban érdekel, és aminek a legkevesebb köze van a mindennapi életedhez!",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
@@ -638,7 +638,7 @@
     },
     {
       "id": "q107",
-      "question": "Szerinted melyik valóságshow-ban lennél a legsikeresebb?",
+      "question": "Szerinted melyik valóságshow_ban lennél a legsikeresebb?",
       "category": "funny",
       "rarity": "common"
     },
@@ -651,13 +651,13 @@
     {
       "id": "q109",
       "question": "Mi az, amit a legtöbb ismerősöd szeret, de te nem?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q110",
       "question": "Ha bekereteznél és felakasztanál egy idézetet a falra, amit a legtöbbször nézegetsz, mi állna rajta?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
@@ -668,128 +668,128 @@
     },
     {
       "id": "q112",
-      "question": "Melyik közösségimédia-felületet használva tanultál a legtöbbet?",
-      "category": "self-knowledge",
+      "question": "Melyik közösségimédia_felületet használva tanultál a legtöbbet?",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q113",
-      "question": "Ha lemondanál az összes közösségimédia-fiókodról, mitől lenne jobb az életed? Hogyan lenne rosszabb az életed?",
-      "category": "self-knowledge",
+      "question": "Ha lemondanál az összes közösségimédia_fiókodról, mitől lenne jobb az életed? Hogyan lenne rosszabb az életed?",
+      "category": "self_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q114",
       "question": "Mi a kedvenc emléked rólunk?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     },
     {
       "id": "q115",
       "question": "Milyen jelekből érzed, hogy szeretlek?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q116",
       "question": "Van olyan tulajdonságom ami zavar téged?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "epic"
     },
     {
       "id": "q117",
       "question": "Mit szeretsz bennem a legjobban?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     },
     {
       "id": "q118",
       "question": "Szerinted milyen egy tökéletes randevú?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     },
     {
       "id": "q119",
       "question": "Milyen jó tulajdonságaim vannak?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     },
     {
       "id": "q120",
       "question": "Boldoggá teszlek?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q121",
       "question": "Mi a legjobb tulajdonságod?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q122",
       "question": "Van olyan dal amiről eszedbe jutok?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     },
     {
       "id": "q123",
       "question": "Van olyan dolog amiért hálás vagy nekem?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     },
     {
       "id": "q124",
       "question": "Ha szomorú volnék, mit tennél, hogy felvidíts?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     },
     {
       "id": "q125",
       "question": "Mi kapcsol ki a legjobban?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q126",
       "question": "Van olyan dolog amivel megbántottalak, csak nem szóltál érte?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "epic"
     },
     {
       "id": "q127",
       "question": "Milyen kompromisszumokra vagy hajlandó a kapcsolatunkban?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q128",
       "question": "Mi biztosítja számodra a nyugalmat?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q129",
       "question": "Mit tegyek, hogy mindig érezd, szeretlek?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q130",
       "question": "Egy fárasztó nap után hogyan szeretnél pihenni?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q131",
       "question": "Ha szomorú vagy, mivel tudlak felvidítani?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     },
     {
       "id": "q132",
       "question": "A feszültségedet mivel tudom oldani?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     },
     {
@@ -801,55 +801,55 @@
     {
       "id": "q134",
       "question": "Mi szerepel a bakancs listádon az első helyen?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q135",
       "question": "Mi a kedvenc helyszíned a városban?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q136",
       "question": "Mitől félsz a legjobban?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q137",
       "question": "Változtatnál valamin az életedben?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q138",
       "question": "Mi volt a legszebb pillanat az életedbe?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q139",
       "question": "Mi a kedvenc úti célod?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q140",
       "question": "Mi a kedvenc könyved, filmed, dalod?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q141",
       "question": "Ki a kedvenc színészed és miért?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q142",
       "question": "Mi a kedvenc reggelid?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
@@ -861,25 +861,25 @@
     {
       "id": "q144",
       "question": "Melyik az a tulajdonság amire a legbüszkébb vagy?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q145",
       "question": "Van olyan álmod amit szeretnél megvalósítani?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q146",
       "question": "Romantikusnak tartod magad?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q147",
       "question": "Van olyan dolog amit megváltoztatnál magadon?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "rare"
     },
     {
@@ -891,103 +891,103 @@
     {
       "id": "q149",
       "question": "Melyik 3 dolog a legfontosabb egy kapcsolatban?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q150",
       "question": "Mi a legjobb fizikai tulajdonságod és miért?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q151",
       "question": "Van olyan titkod amit nem osztanál meg velem?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "legendary"
     },
     {
       "id": "q152",
       "question": "Melyik sikeredre vagy a legbüszkébb?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q153",
       "question": "Kit szeretsz a legjobban a barátaim közül?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     },
     {
       "id": "q154",
       "question": "Kivel van a legközelebbi kapcsolatod a családodban?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q155",
       "question": "Az én családomban ki a legszimpatikusabb?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     },
     {
       "id": "q156",
       "question": "A szüleidet miért tiszteled leginkább?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q157",
       "question": "Miért vagy hálás nekik?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q158",
       "question": "Mi a legkedvesebb gyermekkori emléked?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q159",
       "question": "Bemutatnál a családodnak?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q160",
       "question": "Szerinted a szüleid elfogadnak engem?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q161",
       "question": "Milyen a kapcsolatod a szüleiddel testvéreiddel?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q162",
       "question": "Beszéltél már a barátaidnak rólam?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     },
     {
       "id": "q163",
       "question": "Velem utaznál szívesebben vagy a barátokkal?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q164",
       "question": "Féltékeny vagy ha más férfival beszélgetek?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "epic"
     },
     {
       "id": "q165",
       "question": "Mikor először megláttál, szerelem volt első látásra?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     },
     {
@@ -1005,55 +1005,55 @@
     {
       "id": "q168",
       "question": "Szeretnél gyereket és ha igen, hányat?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "epic"
     },
     {
       "id": "q169",
       "question": "Álmodoztál már rólam?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     },
     {
       "id": "q170",
       "question": "Mit gondolsz a nyitott kapcsolatokról?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "epic"
     },
     {
       "id": "q171",
       "question": "Melyik testrészemet szereted a legjobban?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q172",
       "question": "Szereted ha a srácok teszik meg az első lépést?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q173",
       "question": "Mi volt az első dolog ami eszedbe jutott, mikor megláttál?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     },
     {
       "id": "q174",
       "question": "Mi volt a legjobb része a hetednek?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q175",
       "question": "Munka után, hogyan segítesz nekem feltöltődni?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     },
     {
       "id": "q176",
       "question": "Melyik volt az a film amin utoljára sírtál?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
@@ -1065,31 +1065,31 @@
     {
       "id": "q178",
       "question": "Nálad mi egy megbocsáthatatlan bűn a kapcsolatban?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "epic"
     },
     {
       "id": "q179",
       "question": "Ha élhetnél más országban, melyik lenne az?",
-      "category": "self-knowledge",
+      "category": "self_knowledge",
       "rarity": "common"
     },
     {
       "id": "q180",
       "question": "Ha el kéne utaznom hirtelen hónapokra, velem tartanál?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "rare"
     },
     {
       "id": "q181",
       "question": "Kockára tennéd az életed, hogy megmentsd az enyém?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "epic"
     },
     {
       "id": "q182",
       "question": "Mit tehetek érted, hogy szebbé tegyem a napodat?",
-      "category": "us-knowledge",
+      "category": "us_knowledge",
       "rarity": "common"
     }
   ]

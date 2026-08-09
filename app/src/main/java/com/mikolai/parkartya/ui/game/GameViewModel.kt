@@ -13,6 +13,7 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import timber.log.Timber
 import javax.inject.Inject
 
 @HiltViewModel
@@ -26,6 +27,7 @@ class GameViewModel @Inject constructor(
 
     init {
         val mode: GameMode = getGameMode(savedStateHandle["modeId"] ?: "SINGLE_DECK")
+        Timber.i("GameViewModel initialized with mode: ${mode.name}")
         initGameMode(mode)
         loadCards(mode)
     }
@@ -50,6 +52,7 @@ class GameViewModel @Inject constructor(
 
     fun loadCards(mode: GameMode) {
         viewModelScope.launch {
+            Timber.i("Loading cards for mode: ${mode.name}")
             if (mode == GameMode.SINGLE_DECK) {
                 val mixedCards = repository.getAllCards().shuffled()
 
@@ -80,7 +83,7 @@ class GameViewModel @Inject constructor(
 
     fun onCardClicked(type: CardDeckType) {
         _uiState.update { currentState ->
-
+            Timber.i("Card clicked in deck: ${type.name}")
             val targetList = when (type) {
                 CardDeckType.MIXED -> currentState.remainingMixedCards
                 CardDeckType.SELF_KNOWLEDGE -> currentState.remainingSelfKnowledgeCards
@@ -109,6 +112,7 @@ class GameViewModel @Inject constructor(
 
     fun swipeOutCurrentCard() {
         _uiState.update { currentState ->
+            Timber.i("Swiping out current card")
             currentState.copy(
                 currentCardState = CardInteractionState.SWIPING_OUT
             )
@@ -117,6 +121,7 @@ class GameViewModel @Inject constructor(
 
     fun onCardDismissed() {
         _uiState.update { currentState ->
+            Timber.i("Card dismissed")
             currentState.copy(
                 flippedCard = null,
                 currentCardState = CardInteractionState.IN_STACK
