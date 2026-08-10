@@ -6,7 +6,8 @@ import timber.log.Timber
 import com.mikolai.parkartya.BuildConfig
 
 //TODO: Kártya témája határozza meg a felső kártyát
-//TODO: Rarity-nként eltérő kártya skin
+//TODO: mp3 hangok lejátszása a kártya megjelenésekor
+//TODO: konstansokba kiszervezni
 @HiltAndroidApp
 class CardGameApplication : Application() {
     override fun onCreate() {
