@@ -9,6 +9,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
+import timber.log.Timber
 import javax.inject.Inject
 
 @HiltViewModel
@@ -27,9 +28,12 @@ class SettingsViewModel @Inject constructor(
 
     fun selectMode(mode: GameMode, onModeChanged: (String) -> Unit) {
         viewModelScope.launch {
-            appRepository.setGameMode(mode)
-            _currentMode.value = mode
-            onModeChanged(mode.name)
+            if(mode != _currentMode.value) {
+                Timber.i("Changing game mode to: ${mode.name}")
+                appRepository.setGameMode(mode)
+                _currentMode.value = mode
+                onModeChanged(mode.name)
+            }
         }
     }
 }

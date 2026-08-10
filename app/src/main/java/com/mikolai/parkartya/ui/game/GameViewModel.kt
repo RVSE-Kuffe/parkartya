@@ -26,6 +26,7 @@ class GameViewModel @Inject constructor(
     val uiState: StateFlow<GameUiState> = _uiState.asStateFlow()
 
     init {
+        var modeId = savedStateHandle["modeId"] ?: "asd"
         val mode: GameMode = getGameMode(savedStateHandle["modeId"] ?: "SINGLE_DECK")
         Timber.i("GameViewModel initialized with mode: ${mode.name}")
         initGameMode(mode)
