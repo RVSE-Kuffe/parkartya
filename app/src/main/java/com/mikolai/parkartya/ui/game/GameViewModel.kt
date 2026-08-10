@@ -107,6 +107,7 @@ class GameViewModel @Inject constructor(
     }
 
     fun dismissTutorial() {
+        Timber.i("Dismissing tutorial")
         viewModelScope.launch {
             appRepository.setHasSeenTutorial(true)
             _uiState.update { currentState ->

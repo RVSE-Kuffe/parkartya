@@ -11,19 +11,19 @@ fun TutorialDialog(
     onConfirm: () -> Unit
 ) {
     AlertDialog(
-        onDismissRequest = { onDismiss },
+        onDismissRequest = { onDismiss() },
         title = {
             Text(text = "Hogyan játssz?")
         },
         text = {
             Text(text = "Szia Petra! Most nemrég dobtam össze ezt a játékot, remélem tetszeni fog. " +
-                    "Béta verzióban tart még, építő jellegű kritikűt szívesen elfogadok." +
-                    "Válassz egy paklit a húzáshoz. Ha a kártya megjelent, tappolj rá a kérdés elolvasásához. " +
+                    "Béta verzióban tart még, építő jellegű kritikát szívesen elfogadok." +
+                    "Válassz egy paklit a húzáshoz, tappolj rá majd válaszold meg a kérdést. " +
                     "Húzd el bármelyik irányba a kártyát, vagy tappolj rá ha végeztél!" +
-                    "Játékmódot a bal felső sarokban lévő beállítások menüben tudsz választani.")
+                    "Játékmódot a jobb felső sarokban lévő beállítások menüben tudsz választani.")
         },
         confirmButton = {
-            TextButton(onClick = { onConfirm }) {
+            TextButton(onClick = { onConfirm() }) {
                 Text("Megértettem")
             }
         }
