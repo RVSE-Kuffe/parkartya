@@ -85,6 +85,13 @@ fun GameScreen(
                 tint = MaterialTheme.colorScheme.onBackground
             )
         }
+
+        if(!uiState.hasSeenTutorial) {
+            TutorialDialog(
+                onDismiss = { viewModel.dismissTutorial() },
+                onConfirm = { viewModel.dismissTutorial() }
+            )
+        }
     }
 }
 

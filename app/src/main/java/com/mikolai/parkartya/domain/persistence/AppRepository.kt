@@ -7,4 +7,6 @@ interface AppRepository {
     suspend fun setIsFirstLaunch(isFirstLaunch: Boolean)
     suspend fun getGameMode(): GameMode
     suspend fun setGameMode(gameMode: GameMode)
+    suspend fun getHasSeenTutorial(): Boolean
+    suspend fun setHasSeenTutorial(hasSeenTutorial: Boolean)
 }

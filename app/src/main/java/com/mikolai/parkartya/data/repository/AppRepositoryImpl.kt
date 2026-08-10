@@ -35,9 +35,20 @@ class AppRepositoryImpl(context: Context) : AppRepository {
         sharedPreferences.edit { putString(KEY_GAME_MODE, gameMode.name) }
     }
 
+    override suspend fun getHasSeenTutorial(): Boolean {
+        return withContext(Dispatchers.IO) {
+            sharedPreferences.getBoolean(KEY_HAS_SEEN_TUTORIAL, false)
+        }
+    }
+
+    override suspend fun setHasSeenTutorial(hasSeenTutorial: Boolean) {
+        sharedPreferences.edit() { putBoolean(KEY_HAS_SEEN_TUTORIAL, hasSeenTutorial) }
+    }
+
     companion object {
         private const val PREFS_NAME = "app_settings"
         private const val KEY_IS_FIRST_LAUNCH = "is_first_launch"
         private const val KEY_GAME_MODE = "game_mode"
+        private const val KEY_HAS_SEEN_TUTORIAL = "has_seen_tutorial"
     }
 }

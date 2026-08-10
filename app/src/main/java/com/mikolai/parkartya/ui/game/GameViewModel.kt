@@ -30,16 +30,18 @@ class GameViewModel @Inject constructor(
     init {
         viewModelScope.launch {
             val mode = appRepository.getGameMode()
+            val hasSeenTutorial = appRepository.getHasSeenTutorial()
             Timber.i("GameViewModel initialized with mode: ${mode.name}")
-            initGameMode(mode)
+            initGameModeAndTutorial(mode, hasSeenTutorial)
             loadCards(mode)
         }
     }
 
-    fun initGameMode(mode: GameMode) {
+    fun initGameModeAndTutorial(mode: GameMode, hasSeenTutorial: Boolean) {
         _uiState.update { currentState ->
             currentState.copy(
-                currentGameMode = mode
+                currentGameMode = mode,
+                hasSeenTutorial = hasSeenTutorial
             )
         }
     }
@@ -104,6 +106,17 @@ class GameViewModel @Inject constructor(
         }
     }
 
+    fun dismissTutorial() {
+        viewModelScope.launch {
+            appRepository.setHasSeenTutorial(true)
+            _uiState.update { currentState ->
+                currentState.copy(
+                    hasSeenTutorial = true
+                )
+            }
+        }
+    }
+
     fun swipeOutCurrentCard() {
         _uiState.update { currentState ->
             Timber.i("Swiping out current card")
@@ -139,7 +152,8 @@ data class GameUiState(
     val remainingTaskCards: List<Card> = emptyList(),
     val currentCardState: CardInteractionState = CardInteractionState.IN_STACK,
     val currentGameMode: GameMode = GameMode.SINGLE_DECK,
-    val flippedCard: Card ? = null
+    val flippedCard: Card ? = null,
+    val hasSeenTutorial: Boolean = false
 ) {
     val isGameOver: Boolean
         get() = when (currentGameMode) {
