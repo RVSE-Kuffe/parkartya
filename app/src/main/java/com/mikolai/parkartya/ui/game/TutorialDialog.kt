@@ -16,7 +16,11 @@ fun TutorialDialog(
             Text(text = "Hogyan játssz?")
         },
         text = {
-            Text(text = "Válassz egy paklit a húzáshoz. Ha a kártya megjelent, kattints rá a kérdés elolvasásához. Húzd el bármelyik irányba a kártyát, ha végeztél!")
+            Text(text = "Szia Petra! Most nemrég dobtam össze ezt a játékot, remélem tetszeni fog. " +
+                    "Béta verzióban tart még, építő jellegű kritikűt szívesen elfogadok." +
+                    "Válassz egy paklit a húzáshoz. Ha a kártya megjelent, tappolj rá a kérdés elolvasásához. " +
+                    "Húzd el bármelyik irányba a kártyát, vagy tappolj rá ha végeztél!" +
+                    "Játékmódot a bal felső sarokban lévő beállítások menüben tudsz választani.")
         },
         confirmButton = {
             TextButton(onClick = { onConfirm }) {
