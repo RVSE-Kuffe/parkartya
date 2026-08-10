@@ -26,9 +26,7 @@ class MainViewModel @Inject constructor(
                 Timber.i("First launch detected. Navigating to ModeSelection.")
                 _startDestination.value = NavigationRoute.ModeSelection.route
             } else {
-                val savedMode = repository.getGameMode()
-                Timber.i("Using saved game mode: ${savedMode.name}")
-                _startDestination.value = NavigationRoute.Game.createRoute(savedMode.name)
+                _startDestination.value = NavigationRoute.Game.createRoute("Not relevant")
             }
         }
     }

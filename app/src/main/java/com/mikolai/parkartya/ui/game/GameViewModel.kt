@@ -6,6 +6,7 @@ import androidx.lifecycle.viewModelScope
 import com.mikolai.parkartya.domain.model.Card
 import com.mikolai.parkartya.domain.model.CardTheme
 import com.mikolai.parkartya.domain.model.GameMode
+import com.mikolai.parkartya.domain.persistence.AppRepository
 import com.mikolai.parkartya.domain.persistence.CardRepository
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -19,28 +20,20 @@ import javax.inject.Inject
 @HiltViewModel
 class GameViewModel @Inject constructor(
     savedStateHandle: SavedStateHandle,
-    private val repository: CardRepository
+    private val cardRepository: CardRepository,
+    private val appRepository: AppRepository
 ) : ViewModel() {
     private val _uiState = MutableStateFlow(GameUiState())
 
     val uiState: StateFlow<GameUiState> = _uiState.asStateFlow()
 
     init {
-        var modeId = savedStateHandle["modeId"] ?: "asd"
-        val mode: GameMode = getGameMode(savedStateHandle["modeId"] ?: "SINGLE_DECK")
-        Timber.i("GameViewModel initialized with mode: ${mode.name}")
-        initGameMode(mode)
-        loadCards(mode)
-    }
-
-    fun getGameMode(mode: String): GameMode {
-        var gameMode: GameMode = GameMode.SINGLE_DECK
-        gameMode = try {
-            GameMode.valueOf(mode)
-        } catch (e: IllegalArgumentException) {
-            GameMode.SINGLE_DECK
+        viewModelScope.launch {
+            val mode = appRepository.getGameMode()
+            Timber.i("GameViewModel initialized with mode: ${mode.name}")
+            initGameMode(mode)
+            loadCards(mode)
         }
-        return gameMode
     }
 
     fun initGameMode(mode: GameMode) {
@@ -55,7 +48,7 @@ class GameViewModel @Inject constructor(
         viewModelScope.launch {
             Timber.i("Loading cards for mode: ${mode.name}")
             if (mode == GameMode.SINGLE_DECK) {
-                val mixedCards = repository.getAllCards().shuffled()
+                val mixedCards = cardRepository.getAllCards().shuffled()
 
                 _uiState.update { currentState ->
                     currentState.copy(
@@ -64,10 +57,10 @@ class GameViewModel @Inject constructor(
                     )
                 }
             } else {
-                val selfKnowledge = repository.getCardsByTheme(CardTheme.SELF_KNOWLEDGE.name).shuffled()
-                val usKnowledge = repository.getCardsByTheme(CardTheme.US_KNOWLEDGE.name).shuffled()
-                val funny = repository.getCardsByTheme(CardTheme.FUNNY.name).shuffled()
-                val task = repository.getCardsByTheme(CardTheme.TASK.name).shuffled()
+                val selfKnowledge = cardRepository.getCardsByTheme(CardTheme.SELF_KNOWLEDGE.name).shuffled()
+                val usKnowledge = cardRepository.getCardsByTheme(CardTheme.US_KNOWLEDGE.name).shuffled()
+                val funny = cardRepository.getCardsByTheme(CardTheme.FUNNY.name).shuffled()
+                val task = cardRepository.getCardsByTheme(CardTheme.TASK.name).shuffled()
 
                 _uiState.update { currentState ->
                     currentState.copy(
