@@ -24,7 +24,23 @@ fun AppNavigation(
             )
         }
         composable(NavigationRoute.Game.route) {
-            GameScreen()
+            GameScreen(
+                onNavigateToSettings = {
+                    navController.navigate(NavigationRoute.Settings.route)
+                }
+            )
+        }
+        composable(NavigationRoute.Settings.route) {
+            SettingsScreen(
+                onBack = {
+                    navController.popBackStack()
+                },
+                onModeChanged = { newModeId ->
+                    navController.navigate(NavigationRoute.Game.createRoute(newModeId)) {
+                        popUpTo(NavigationRoute.Game.route) { inclusive = true }
+                    }
+                }
+            )
         }
     }
 }

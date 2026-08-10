@@ -5,6 +5,7 @@ sealed class NavigationRoute(val route: String) {
     object Game : NavigationRoute("game/{modeId}") {
         fun createRoute(modeId: String) = "game/$modeId"
     }
+    object Settings : NavigationRoute("settings")
 }
 
 enum class CardDeckType {
