@@ -5,7 +5,6 @@ import dagger.hilt.android.HiltAndroidApp
 import timber.log.Timber
 import com.mikolai.parkartya.BuildConfig
 
-//TODO: játékmód választó a gamescreen-en
 //TODO: Kártya témája határozza meg a felső kártyát
 //TODO: Rarity-nként eltérő kártya skin
 @HiltAndroidApp

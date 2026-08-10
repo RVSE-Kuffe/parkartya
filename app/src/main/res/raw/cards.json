@@ -632,7 +632,7 @@
     },
     {
       "id": "q106",
-      "question": "Ha holnap tetováltatnál valamit magad, mit ábrázolna?",
+      "question": "Ha holnap tetováltatnál valamit magadra, mit ábrázolna?",
       "category": "funny",
       "rarity": "common"
     },
@@ -1091,6 +1091,350 @@
       "question": "Mit tehetek érted, hogy szebbé tegyem a napodat?",
       "category": "us_knowledge",
       "rarity": "common"
+    },
+    {
+      "id": "f001",
+      "question": "Ha egy állat bőrébe bújhatnál egy napra, melyiket választanád, és mit csinálnál?",
+      "category": "funny",
+      "rarity": "common"
+    },
+    {
+      "id": "f002",
+      "question": "Mi az a szokásod, amiről tudod, hogy furcsa, de nem tudsz leszokni róla?",
+      "category": "funny",
+      "rarity": "common"
+    },
+    {
+      "id": "f003",
+      "question": "Melyik szuperképességet választanád: repülés vagy láthatatlanná válás?",
+      "category": "funny",
+      "rarity": "common"
+    },
+    {
+      "id": "f004",
+      "question": "Ha egy valóságshow-ban szerepelnél velem, szerinted minket dobnának ki elsőként vagy nyernénk?",
+      "category": "funny",
+      "rarity": "common"
+    },
+    {
+      "id": "f005",
+      "question": "Mi az az étel, amit sosem ennél meg, még ha fizetnének is érte?",
+      "category": "funny",
+      "rarity": "common"
+    },
+    {
+      "id": "f006",
+      "question": "Melyik rajzfilmfigura hasonlít rád a leginkább?",
+      "category": "funny",
+      "rarity": "common"
+    },
+    {
+      "id": "f007",
+      "question": "Ha holnap egy híres influenszer lennél, miről posztolnál a legtöbbet?",
+      "category": "funny",
+      "rarity": "common"
+    },
+    {
+      "id": "f008",
+      "question": "Mi a legkínosabb csengőhang, amit valaha használtál?",
+      "category": "funny",
+      "rarity": "common"
+    },
+    {
+      "id": "f009",
+      "question": "Ha egy szót kellene kiabálnod minden reggel ébredéskor, mi lenne az?",
+      "category": "funny",
+      "rarity": "common"
+    },
+    {
+      "id": "f010",
+      "question": "Melyik szuperhős-jelmezt húznád fel a legszívesebben egy fellépésre?",
+      "category": "funny",
+      "rarity": "common"
+    },
+    {
+      "id": "f011",
+      "question": "Mi az az egy dolog, amit mindig elrontasz a konyhában?",
+      "category": "funny",
+      "rarity": "common"
+    },
+    {
+      "id": "f012",
+      "question": "Ha egy állatkerti állat lehetnél egy napig, melyiket választanád, és miért éppen azt?",
+      "category": "funny",
+      "rarity": "common"
+    },
+    {
+      "id": "f013",
+      "question": "Melyik dal szól a fejedben, amikor szerelmes vagy?",
+      "category": "funny",
+      "rarity": "common"
+    },
+    {
+      "id": "f014",
+      "question": "Ha egy talkshow-t vezethetnél, ki lenne az álom-vendéged?",
+      "category": "funny",
+      "rarity": "rare"
+    },
+    {
+      "id": "f015",
+      "question": "Mi a legviccesebb dolog, amit valaha én csináltam előtted?",
+      "category": "funny",
+      "rarity": "rare"
+    },
+    {
+      "id": "f016",
+      "question": "Ha egy szörnyfilmben szerepelnél, milyen szörny lennél, és mit csinálnál elsőként?",
+      "category": "funny",
+      "rarity": "rare"
+    },
+    {
+      "id": "f017",
+      "question": "Mi az a szó vagy hang, amit mindig rosszul ejtesz ki?",
+      "category": "funny",
+      "rarity": "rare"
+    },
+    {
+      "id": "f018",
+      "question": "Ha egy napra kicserélhetnénk a testünket, mit csinálnál elsőként az én bőrömben?",
+      "category": "funny",
+      "rarity": "rare"
+    },
+    {
+      "id": "f019",
+      "question": "Melyik közös fotónkon nézünk ki a legviccesebben?",
+      "category": "funny",
+      "rarity": "rare"
+    },
+    {
+      "id": "f020",
+      "question": "Ha egy stand-up comedy estét tartanál rólam, mi lenne az első poén?",
+      "category": "funny",
+      "rarity": "rare"
+    },
+    {
+      "id": "f021",
+      "question": "Mi az a leghülyébb becenév, amit valaha kaptál valakitől?",
+      "category": "funny",
+      "rarity": "rare"
+    },
+    {
+      "id": "f022",
+      "question": "Ha egy reality show-t forgatnának rólunk, mi lenne a címe?",
+      "category": "funny",
+      "rarity": "rare"
+    },
+    {
+      "id": "f023",
+      "question": "Melyik állathang-utánzásod a legjobb?",
+      "category": "funny",
+      "rarity": "epic"
+    },
+    {
+      "id": "f024",
+      "question": "Mi az a titkos tánclépésed, amit csak zuhany alatt mutatsz meg?",
+      "category": "funny",
+      "rarity": "epic"
+    },
+    {
+      "id": "f025",
+      "question": "Ha most rögtön el kellene énekelned egy szerelmes dalt nekem, melyiket választanád?",
+      "category": "funny",
+      "rarity": "epic"
+    },
+    {
+      "id": "f026",
+      "question": "Mi az a legkínosabb pillanat, amit velem éltél át nyilvános helyen?",
+      "category": "funny",
+      "rarity": "epic"
+    },
+    {
+      "id": "f027",
+      "question": "Ha egy paródiafilmet forgatnának a kapcsolatunkról, ki játszana téged és ki engem?",
+      "category": "funny",
+      "rarity": "legendary"
+    },
+    {
+      "id": "f028",
+      "type": "task",
+      "question": "Utánozz le egy állathangot, amit a párod kitalál!",
+      "category": "task",
+      "rarity": "common"
+    },
+    {
+      "id": "f029",
+      "type": "task",
+      "question": "Mondj egy bókot a párodnak úgy, mintha egy rádióban dolgozó bemondó lennél!",
+      "category": "task",
+      "rarity": "common"
+    },
+    {
+      "id": "f030",
+      "type": "task",
+      "question": "Táncolj el 10 másodpercet zene nélkül, teljes átéléssel!",
+      "category": "task",
+      "rarity": "common"
+    },
+    {
+      "id": "f031",
+      "type": "task",
+      "question": "Mesélj el egy viccet, és ha nem nevet a párod, igyál egy kortyot!",
+      "category": "task",
+      "rarity": "common"
+    },
+    {
+      "id": "f032",
+      "type": "task",
+      "question": "Adj a párodnak egy vállmasszázst 30 másodpercig!",
+      "category": "task",
+      "rarity": "common"
+    },
+    {
+      "id": "f033",
+      "type": "task",
+      "question": "Utánozd le, ahogy a párod szokott enni!",
+      "category": "task",
+      "rarity": "common"
+    },
+    {
+      "id": "f034",
+      "type": "task",
+      "question": "Mondd el hátrafelé a saját neved, majd a párodét is!",
+      "category": "task",
+      "rarity": "common"
+    },
+    {
+      "id": "f035",
+      "type": "task",
+      "question": "Csinálj egy szelfit a párod választása szerinti fura grimasszal!",
+      "category": "task",
+      "rarity": "common"
+    },
+    {
+      "id": "f036",
+      "type": "task",
+      "question": "Énekeld el a kedvenc dalod refrénjét operaénekes stílusban!",
+      "category": "task",
+      "rarity": "common"
+    },
+    {
+      "id": "f037",
+      "type": "task",
+      "question": "Fogd meg a párod kezét, és mondd el neki, mit szeretsz a kezében!",
+      "category": "task",
+      "rarity": "common"
+    },
+    {
+      "id": "f038",
+      "type": "task",
+      "question": "Ölelj meg 20 másodpercig szó nélkül!",
+      "category": "task",
+      "rarity": "common"
+    },
+    {
+      "id": "f039",
+      "type": "task",
+      "question": "Mondj három bókot a párodnak, amiben nem szerepelhet a külseje!",
+      "category": "task",
+      "rarity": "rare"
+    },
+    {
+      "id": "f040",
+      "type": "task",
+      "question": "Meséld el a legelső benyomásod a párodról, amikor megismerted!",
+      "category": "task",
+      "rarity": "rare"
+    },
+    {
+      "id": "f041",
+      "type": "task",
+      "question": "Utánozz le egy híres párt egy filmből vagy sorozatból, amíg a párod ki nem találja, kik ők!",
+      "category": "task",
+      "rarity": "rare"
+    },
+    {
+      "id": "f042",
+      "type": "task",
+      "question": "Csukott szemmel próbáld megrajzolni a párod arcát egy papírra 1 percben!",
+      "category": "task",
+      "rarity": "rare"
+    },
+    {
+      "id": "f043",
+      "type": "task",
+      "question": "Mondj el egy közös emléket úgy, mintha hírolvasó lennél!",
+      "category": "task",
+      "rarity": "rare"
+    },
+    {
+      "id": "f044",
+      "type": "task",
+      "question": "Adj elő egy 10 másodperces táncot, amit a párod nevez meg (pl. salsa, robot, break)!",
+      "category": "task",
+      "rarity": "rare"
+    },
+    {
+      "id": "f045",
+      "type": "task",
+      "question": "Cseréljetek helyet egy percre, és utánozzátok egymás jellegzetes mondását!",
+      "category": "task",
+      "rarity": "rare"
+    },
+    {
+      "id": "f046",
+      "type": "task",
+      "question": "Mondj egy bókot a párodnak úgy, hogy közben nem nézhetsz rá!",
+      "category": "task",
+      "rarity": "rare"
+    },
+    {
+      "id": "f047",
+      "type": "task",
+      "question": "Írj a párod tenyerébe egy szót az ujjaddal, és találja ki, mi az!",
+      "category": "task",
+      "rarity": "epic"
+    },
+    {
+      "id": "f048",
+      "type": "task",
+      "question": "Mesélj el egy olyan pillanatot, amikor igazán büszke voltál a párodra – hangosan, szemkontaktussal!",
+      "category": "task",
+      "rarity": "epic"
+    },
+    {
+      "id": "f049",
+      "type": "task",
+      "question": "Csukott szemmel etesd meg a párodat egy falat étellel!",
+      "category": "task",
+      "rarity": "epic"
+    },
+    {
+      "id": "f050",
+      "type": "task",
+      "question": "Mondd el a párodnak, mi az, amit a legjobban csodálsz benne – de csak suttogva a fülébe!",
+      "category": "task",
+      "rarity": "epic"
+    },
+    {
+      "id": "f051",
+      "type": "task",
+      "question": "Játsszatok el egy híres filmjelenetet kettesben, amit a párod választ!",
+      "category": "task",
+      "rarity": "epic"
+    },
+    {
+      "id": "f052",
+      "type": "task",
+      "question": "Táncoljatok együtt egy teljes dalt, szemkontaktust tartva végig!",
+      "category": "task",
+      "rarity": "legendary"
+    },
+    {
+      "id": "f053",
+      "type": "task",
+      "question": "Mondd el a párodnak élőben, spontán, hogy mi a kedvenc emléked róla – felkészülés nélkül!",
+      "category": "task",
+      "rarity": "legendary"
     }
   ]
 }
