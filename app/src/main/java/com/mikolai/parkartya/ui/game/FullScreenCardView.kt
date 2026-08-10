@@ -49,6 +49,7 @@ fun FullscreenCardView(
     val offsetX = remember { Animatable(0f) }
     val offsetY = remember { Animatable(0f) }
     val rotationY = remember { Animatable(180f) }
+    val rotationZ = remember { Animatable(0f) }
 
     LaunchedEffect(card) {
         rotationY.animateTo(
@@ -59,10 +60,27 @@ fun FullscreenCardView(
 
     LaunchedEffect(interactionState) {
         if (interactionState == CardInteractionState.SWIPING_OUT) {
-            offsetY.animateTo(
-                targetValue = screenHeight,
-                animationSpec = tween(durationMillis = 400, easing = FastOutLinearInEasing)
-            )
+            kotlinx.coroutines.coroutineScope {
+                launch {
+                    offsetX.animateTo(
+                        targetValue = screenWidth,
+                        animationSpec = tween(durationMillis = 400, easing = FastOutLinearInEasing)
+                    )
+                }
+                launch {
+                    rotationZ.animateTo(
+                        targetValue = 20f,
+                        animationSpec = tween(durationMillis = 400, easing = FastOutLinearInEasing)
+                    )
+                }
+                launch {
+                    offsetY.animateTo(
+                        targetValue = screenHeight / 4,
+                        animationSpec = tween(durationMillis = 400, easing = FastOutLinearInEasing)
+                    )
+                }
+            }
+
             onDismissed()
         }
     }
