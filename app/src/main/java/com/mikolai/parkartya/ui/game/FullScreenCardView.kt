@@ -46,10 +46,11 @@ fun FullscreenCardView(
     val screenHeight = with(density) { configuration.screenHeightDp.dp.toPx() }
 
     val scope = rememberCoroutineScope()
-    val offsetX = remember { Animatable(0f) }
-    val offsetY = remember { Animatable(0f) }
-    val rotationY = remember { Animatable(180f) }
-    val rotationZ = remember { Animatable(0f) }
+
+    val offsetX = remember(card) { Animatable(0f) }
+    val offsetY = remember(card) { Animatable(0f) }
+    val rotationY = remember(card) { Animatable(180f) }
+    val rotationZ = remember(card) { Animatable(0f) }
 
     LaunchedEffect(card) {
         rotationY.animateTo(
@@ -60,26 +61,13 @@ fun FullscreenCardView(
 
     LaunchedEffect(interactionState) {
         if (interactionState == CardInteractionState.SWIPING_OUT) {
-            kotlinx.coroutines.coroutineScope {
-                launch {
-                    offsetX.animateTo(
-                        targetValue = screenWidth,
-                        animationSpec = tween(durationMillis = 400, easing = FastOutLinearInEasing)
-                    )
-                }
-                launch {
-                    rotationZ.animateTo(
-                        targetValue = 20f,
-                        animationSpec = tween(durationMillis = 400, easing = FastOutLinearInEasing)
-                    )
-                }
-                launch {
-                    offsetY.animateTo(
-                        targetValue = screenHeight / 4,
-                        animationSpec = tween(durationMillis = 400, easing = FastOutLinearInEasing)
-                    )
-                }
-            }
+            val jobX = launch { offsetX.animateTo(screenWidth + 200f, tween(400, easing = FastOutLinearInEasing)) }
+            val jobY = launch { offsetY.animateTo(screenHeight / 4, tween(400, easing = FastOutLinearInEasing)) }
+            val jobZ = launch { rotationZ.animateTo(20f, tween(400, easing = FastOutLinearInEasing)) }
+
+            jobX.join()
+            jobY.join()
+            jobZ.join()
 
             onDismissed()
         }
@@ -97,52 +85,60 @@ fun FullscreenCardView(
                 .offset { IntOffset(offsetX.value.roundToInt(), offsetY.value.roundToInt()) }
                 .graphicsLayer {
                     this.rotationY = rotationY.value
+                    this.rotationZ = rotationZ.value
                     cameraDistance = 12f * density.density
                 }
-                .pointerInput(Unit) {
-                    detectDragGestures(
-                        onDragEnd = {
-                            val targetX = when {
-                                offsetX.value > screenWidth / 3 -> screenWidth
-                                offsetX.value < -screenWidth / 3 -> -screenWidth
-                                else -> 0f
-                            }
-                            val targetY = when {
-                                offsetY.value > screenHeight / 3 -> screenHeight
-                                offsetY.value < -screenHeight / 3 -> -screenHeight
-                                else -> 0f
-                            }
-
-                            if (targetX != 0f || targetY != 0f) {
-                                scope.launch {
-                                    if (targetX != 0f) {
-                                        offsetX.animateTo(targetX, tween(300))
-                                    } else {
-                                        offsetY.animateTo(targetY, tween(300))
-                                    }
-                                    onDismissed()
-                                }
-                            } else {
-                                scope.launch {
-                                    offsetX.animateTo(0f, tween(300))
-                                    offsetY.animateTo(0f, tween(300))
-                                }
-                            }
-                        },
-                        onDrag = { change, dragAmount ->
-                            change.consume()
-                            scope.launch {
-                                offsetX.snapTo(offsetX.value + dragAmount.x)
-                                offsetY.snapTo(offsetY.value + dragAmount.y)
-                            }
-                        }
-                    )
-                }
-                .clickable {
+                .pointerInput(interactionState) {
+                    // Csak akkor engedjük a húzást (swipe), ha a kártya stabilan kint van
                     if (interactionState == CardInteractionState.FLIPPED_FULLSCREEN) {
-                        onClick()
+                        detectDragGestures(
+                            onDragEnd = {
+                                val targetX = when {
+                                    offsetX.value > screenWidth / 3 -> screenWidth + 200f
+                                    offsetX.value < -screenWidth / 3 -> -(screenWidth + 200f)
+                                    else -> 0f
+                                }
+                                val targetY = when {
+                                    offsetY.value > screenHeight / 3 -> screenHeight + 200f
+                                    offsetY.value < -screenHeight / 3 -> -(screenHeight + 200f)
+                                    else -> 0f
+                                }
+
+                                if (targetX != 0f || targetY != 0f) {
+                                    scope.launch {
+                                        val jZ = launch { rotationZ.animateTo(if (targetX > 0) 20f else -20f, tween(300)) }
+                                        val jX = launch { offsetX.animateTo(targetX, tween(300)) }
+                                        val jY = launch { offsetY.animateTo(targetY, tween(300)) }
+
+                                        jZ.join()
+                                        jX.join()
+                                        jY.join()
+
+                                        onDismissed()
+                                    }
+                                } else {
+                                    scope.launch {
+                                        launch { rotationZ.animateTo(0f, tween(300)) }
+                                        launch { offsetX.animateTo(0f, tween(300)) }
+                                        launch { offsetY.animateTo(0f, tween(300)) }
+                                    }
+                                }
+                            },
+                            onDrag = { change, dragAmount ->
+                                change.consume()
+                                scope.launch {
+                                    offsetX.snapTo(offsetX.value + dragAmount.x)
+                                    offsetY.snapTo(offsetY.value + dragAmount.y)
+                                    rotationZ.snapTo(offsetX.value / 30f)
+                                }
+                            }
+                        )
                     }
-                },
+                }
+                .clickable(
+                    enabled = interactionState == CardInteractionState.FLIPPED_FULLSCREEN,
+                    onClick = { onClick() }
+                ),
             shape = RoundedCornerShape(24.dp),
             colors = CardDefaults.cardColors(
                 containerColor = if (rotationY.value > 90f) Color.LightGray else Color.White
@@ -158,7 +154,8 @@ fun FullscreenCardView(
                         text = card.content,
                         textAlign = TextAlign.Center,
                         style = MaterialTheme.typography.headlineMedium,
-                        color = Color.Black
+                        color = Color.Black,
+                        modifier = Modifier.padding(16.dp)
                     )
                 }
             }

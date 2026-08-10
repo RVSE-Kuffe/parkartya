@@ -49,7 +49,8 @@ fun GameScreen(
                 text = "Vége a játéknak!",
                 style = MaterialTheme.typography.headlineMedium
             )
-        } else if (uiState.currentCardState == CardInteractionState.FLIPPED_FULLSCREEN) {
+        } else if (uiState.currentCardState == CardInteractionState.FLIPPED_FULLSCREEN
+            || uiState.currentCardState == CardInteractionState.SWIPING_OUT) {
             FullscreenCardView(
                 card = uiState.flippedCard!!,
                 interactionState = uiState.currentCardState,
