@@ -14,15 +14,6 @@ fun AppNavigation(
         navController = navController,
         startDestination = startDestination
     ) {
-        composable(NavigationRoute.ModeSelection.route) {
-            ModeSelectionScreen(
-                onModeSelected = { modeId ->
-                    navController.navigate(NavigationRoute.Game.createRoute(modeId)) {
-                        popUpTo(NavigationRoute.ModeSelection.route) { inclusive = true }
-                    }
-                }
-            )
-        }
         composable(NavigationRoute.Game.route) {
             GameScreen(
                 onNavigateToSettings = {
@@ -35,8 +26,8 @@ fun AppNavigation(
                 onBack = {
                     navController.popBackStack()
                 },
-                onModeChanged = { newModeId ->
-                    navController.navigate(NavigationRoute.Game.createRoute(newModeId)) {
+                onModeChanged = {
+                    navController.navigate(NavigationRoute.Game.route) {
                         popUpTo(NavigationRoute.Game.route) { inclusive = true }
                     }
                 }

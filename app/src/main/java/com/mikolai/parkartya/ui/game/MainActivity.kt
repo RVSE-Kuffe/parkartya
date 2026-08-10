@@ -16,6 +16,7 @@ import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
+import com.mikolai.parkartya.domain.model.GameMode
 import dagger.hilt.android.AndroidEntryPoint
 
 @AndroidEntryPoint
@@ -24,22 +25,11 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         setContent {
             MaterialTheme {
-                val mainViewModel: MainViewModel = hiltViewModel()
-                val startDestination by mainViewModel.startDestination.collectAsState()
-
-                if (startDestination != null) {
-                    val navController = rememberNavController()
-                    AppNavigation(
-                        navController = navController,
-                        startDestination = startDestination!!
-                    )
-                } else {
-                    Box(
-                        modifier = Modifier
-                            .fillMaxSize()
-                            .background(MaterialTheme.colorScheme.background)
-                    )
-                }
+                val navController = rememberNavController()
+                AppNavigation(
+                    navController = navController,
+                    startDestination = NavigationRoute.Game.route
+                )
             }
         }
     }

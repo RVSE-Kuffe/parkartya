@@ -26,13 +26,13 @@ class SettingsViewModel @Inject constructor(
         }
     }
 
-    fun selectMode(mode: GameMode, onModeChanged: (String) -> Unit) {
+    fun selectMode(mode: GameMode, onModeChanged: () -> Unit) {
         viewModelScope.launch {
             if(mode != _currentMode.value) {
                 Timber.i("Changing game mode to: ${mode.name}")
                 appRepository.setGameMode(mode)
                 _currentMode.value = mode
-                onModeChanged(mode.name)
+                onModeChanged()
             }
         }
     }

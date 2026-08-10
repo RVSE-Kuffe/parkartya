@@ -31,7 +31,7 @@ import com.mikolai.parkartya.domain.model.GameMode
 @Composable
 fun SettingsScreen(
     onBack: () -> Unit,
-    onModeChanged: (String) -> Unit,
+    onModeChanged: () -> Unit,
     viewModel: SettingsViewModel = hiltViewModel()
 ) {
     val currentMode by viewModel.currentMode.collectAsState()
